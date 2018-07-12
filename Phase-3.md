@@ -1,4 +1,4 @@
-# # **Phase 3 – Develop a ping pong game logic using mouse**
+# **Phase 3 – Develop a ping pong game logic using mouse**
 ***
 
 
