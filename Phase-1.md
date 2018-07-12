@@ -1,3 +1,6 @@
+# **Phase 1 -Setup Xilinux operating system environment**
+***
+
 ## **Description:**
 The first phase is about setting up the Xillinux operating system on the Zybo board using a microSD card. The typical setup requires Zybo board, microSD card, a monitor for displaying the game, USB keyboard and mouse and cables required for the connection. This includes a USB hub, a HDMI cable, 5V power adapter, and an ethernet connection. Once all the peripherals are connected and the board is powered up, we will be able to see the display on the monitor. We will also be needing an ethernet connection through which we will be able to download the required libraries on the OS for displaying the mouse pointer.
 
