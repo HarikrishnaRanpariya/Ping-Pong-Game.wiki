@@ -11,6 +11,6 @@
 1. [Theory](https://github.com/HarikrishnaRanpariya/Ping-Pong-Game/wiki/3.-Theory)
 1. [Conclusion](https://github.com/HarikrishnaRanpariya/Ping-Pong-Game/wiki/4.-Conclusion)
 
-![Ping Pong Game](https://github.com/HarikrishnaRanpariya/Ping-Pong-Game/blob/master/PingPong.gif)
+![Ping Pong Game](https://github.com/HarikrishnaRanpariya/Ping-Pong-Game/blob/master/Images/PingPong.gif)
 
 
